@@ -22,7 +22,7 @@ a single trusted IP.
 
 ---
 
-## Terraform Resources
+## AWS Resources
 
 | Concept | Where |
 |---|---|
@@ -36,7 +36,7 @@ a single trusted IP.
 | Variables instead of hardcoded values	| `variables.tf` |
 ---
 
-## Prerequisites
+## Setup
 
 - Terraform >= 1.5
 - AWS CLI configured (`aws configure`)
@@ -166,9 +166,7 @@ no Load Balancer intentionally left out to avoid any surprise charges.
 
 ---
 
-## What I'd Do Differently at Production Scale
-
-Being upfront about this project's limits, on purpose:
+## Not in this Lab 
 
 - **No remote state**  state is currently local, a real team setup needs S3 + DynamoDB for shared state and locking (next on my learning list).
 - **No IAM role on the instance**  left out intentionally to keep this lab focused on networking a production instance would assume a role instead of relying on default permissions.
