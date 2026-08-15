@@ -1,0 +1,26 @@
+# Local terraform working files
+**/.terraform/*
+
+# State files contain resource IDs, IPs, sometimes sensitive data
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Variable files that may hold real/sensitive values
+*.tfvars
+*.tfvars.json
+!terraform.tfvars.example
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI config (can contain credentials)
+.terraformrc
+terraform.rc
